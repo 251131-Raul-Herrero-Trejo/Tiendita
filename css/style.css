@@ -38,3 +38,13 @@
     border-radius: 5px;
     min-height: 400px;
 }
+
+.volver {
+    display: inline-block;
+    margin-top: 20px;
+    color: black;
+}
+
+.volver:hover {
+    color: #bdb83a;
+}
